@@ -1,0 +1,178 @@
+html {
+    font-size: 62.5%;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Outfit', sans-serif;
+    padding: 5rem 2rem;
+    background-color: #F3E6D8;
+}
+
+.container {
+    max-width: 700px;
+    padding: 3rem;
+    background-color: white;
+    border-radius: 2rem;
+}
+
+.image {
+    margin-bottom: 2.5rem;
+}
+
+.image img {
+    display: inline-block;
+    width: 100%;
+    height: 50%;
+    border-radius: 1rem;
+}
+
+.info-principal {
+    margin-bottom: 2rem;
+}
+
+.info-principal h1 {
+    font-size: 3.2rem;
+    font-family: 'Young Serif', serif;
+    font-weight: 500;
+    color: #2E2E2E;
+}
+
+.info-principal p {
+    font-size: 1.4rem;
+    color: #5F574E;
+    font-weight: 420;
+}
+
+.preparation {
+    background-color: #FFF5FA;
+    border-radius: 1rem;
+    padding: 2rem;
+    margin-top: 2.5rem;
+}
+
+.preparation h3 {
+    color: #7A284E;
+    font-size: 1.8rem;
+    font-weight: 600;
+    letter-spacing: -.2px;
+    margin-bottom: 1rem;
+}
+
+.lista-desordenada,
+.lista-ordenada {
+    margin-left: 2.2rem;
+    display: flex;
+    flex-direction: column;
+    gap: .8rem;
+}
+
+.lista-desordenada li {
+    color: #7A284E;
+    padding-left: 1rem;
+}
+
+.lista-ordenada li {
+    padding-left: 1rem;
+}
+
+.lista-ordenada li::marker {
+    color: #854632;
+    padding-left: 1rem;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.lista-desordenada p,
+.lista-ordenada p {
+    font-size: 1.5rem;
+    color: #5F574E;
+}
+
+.texto-negrita {
+    color: #2E2E2E;
+    font-weight: 700;
+}
+
+.titulo-secundario {
+    font-size: 2.5rem;
+    font-family: 'Young Serif', serif;
+    color: #854632;
+    font-weight: 400;
+    margin-bottom: 1.2rem;
+}
+
+.ingredients,
+.instructions {
+    border-bottom: 1px solid #E3DDD7;
+    padding-bottom: 2rem;
+    margin-top: 2rem;
+}
+
+.ingredients p {
+    font-size: 1.5rem;
+    font-weight: 450;
+}
+
+.nutrition {
+    margin-top: 2rem;
+}
+
+.nutrition p {
+    font-size: 1.4rem;
+    color: #5F574E;
+}
+
+.nutrition-table {
+    margin-top: 2rem;
+    width: 100%;
+}
+
+.nutrition-table tr {
+    border-bottom: 1px solid #E3DDD7;
+    display: flex;
+    padding: 1rem 2rem;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 20%;
+}
+
+.nutrition-table td {
+    font-size: 1.6rem;
+    font-weight: 450;
+}
+
+.nutrition-table .valor {
+    color: #854632;
+    font-size: 1.8rem;
+}
+
+@media screen and (max-width: 425px) {
+
+    .container {
+        padding: 0;
+    }
+
+
+    .image img {
+        display: inline-block;
+        width: 100%;
+        height: 50%;
+        border-radius: 0;
+    }
+
+    .info-principal, .nutrition, .ingredients, .instructions{
+        padding: 3rem;
+    }
+
+
+
+}
